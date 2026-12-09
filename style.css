@@ -219,3 +219,47 @@ body {
 #detailDesc{
     font-weight: normal;
 }
+
+@media (max-width: 768px) {
+    .tutorSplit {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .scrollSplit, .detailSplit {
+        width: 95%;
+        box-sizing: border-box;
+    }
+
+    .detailSplit {
+        min-height: 39vh;
+    }
+
+    .scrollSplit {
+        max-height: 30vh;
+    }
+
+    .listButton {
+        padding: 10px 12px;
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .listButton img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .buttonGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .headerBox, .pageTitleBox {
+        width: 75%;
+    }
+
+    .newsletter {
+        width: 75%;
+    }
+}
