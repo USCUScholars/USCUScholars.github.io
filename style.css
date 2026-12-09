@@ -136,7 +136,7 @@ body {
 
 .tutorSplit{
     display: flex;
-    height: 400px;
+    height: 585px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     text-align: center;
     border-style: solid;
@@ -225,6 +225,7 @@ body {
         flex-direction: column-reverse;
         align-items: center;
         gap: 10px;
+        height: auto;
     }
 
     .scrollSplit, .detailSplit {
