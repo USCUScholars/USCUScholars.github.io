@@ -173,6 +173,7 @@ body {
     font-weight: bold;
     font-size: 15px;
     text-align: center;
+    align-items: center;
     white-space: normal;
     overflow-wrap: anywhere;
     border-style: solid;
@@ -181,7 +182,12 @@ body {
     border-radius: 10px;
     background-color: white;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    padding: 16px;
+    gap: 15px;
+    padding: 15px 20px;
+}
+
+.listButton img {
+    flex-shrink: 0;
 }
 
 .listButton:hover {  
