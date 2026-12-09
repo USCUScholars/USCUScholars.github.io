@@ -161,6 +161,10 @@ body {
     gap: 5px;
 }
 
+.tutorText{
+    text-align: center;
+}
+
 .listButton{
     display: flex;
     justify-content: space-between;
